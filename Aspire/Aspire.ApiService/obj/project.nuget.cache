@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xCMsTdaNim0=",
+  "dgSpecHash": "4++le2nYoAM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspire.ApiService\\Aspire.ApiService.csproj",
+  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\aspire\\Aspire.ApiService\\Aspire.ApiService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\aspire.microsoft.entityframeworkcore.sqlserver\\9.5.1\\aspire.microsoft.entityframeworkcore.sqlserver.9.5.1.nupkg.sha512",
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\azure.core\\1.47.3\\azure.core.1.47.3.nupkg.sha512",

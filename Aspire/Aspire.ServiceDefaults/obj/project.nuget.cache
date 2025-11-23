@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Z8DZzAWFV2U=",
+  "dgSpecHash": "+mBb9Gs0Da0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
+  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\9.9.0\\microsoft.extensions.ambientmetadata.application.9.9.0.nupkg.sha512",
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\9.9.0\\microsoft.extensions.compliance.abstractions.9.9.0.nupkg.sha512",

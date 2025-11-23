@@ -1,8 +1,6 @@
 namespace Aspire.Persistence;
 
-/// <summary>
-/// Represents a video game entry for the gaming catalog.
-/// </summary>
+// fiche jeu pour le cata, on bourre toutes les infos ici
 public class Game
 {
     public int Id { get; set; }

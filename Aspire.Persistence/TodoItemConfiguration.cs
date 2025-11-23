@@ -3,9 +3,7 @@ namespace Aspire.Persistence;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-/// <summary>
-/// Isolates the EF Core configuration for <see cref="TodoItem" />.
-/// </summary>
+// mapping EF du todo, vite fait bien fait
 public sealed class TodoItemConfiguration : IEntityTypeConfiguration<TodoItem>
 {
     public void Configure(EntityTypeBuilder<TodoItem> builder)

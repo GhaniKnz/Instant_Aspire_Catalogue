@@ -17,5 +17,5 @@ public class Aspire_AppHost
     /// <summary>
     /// The path to the Aspire Host project.
     /// </summary>
-    public static string ProjectPath => """C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP_Aspire\Aspire\Aspire.AppHost""";
+    public static string ProjectPath => """C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP\TP_Aspire\TP_Aspire\aspire\Aspire.AppHost""";
 }

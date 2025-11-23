@@ -22,10 +22,10 @@ internal static partial class CookieOidcServiceCollectionExtensions
         {
             if (requestOfflineAccess)
             {
-                // Request a refresh_token.
+                // on veut un refresh token pour tenir la session
                 oidcOptions.Scope.Add(OpenIdConnectScope.OfflineAccess);
             }
-            // Store the refresh_token.
+            // on stocke les tokens en cookie
             oidcOptions.SaveTokens = true;
         });
         return services;

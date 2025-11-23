@@ -3,9 +3,7 @@ namespace Aspire.Persistence;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-/// <summary>
-/// EF Core configuration for the <see cref="Game" /> entity.
-/// </summary>
+// mapping EF du game, pas hyper propre mais ca roule
 public sealed class GameConfiguration : IEntityTypeConfiguration<Game>
 {
     public void Configure(EntityTypeBuilder<Game> builder)

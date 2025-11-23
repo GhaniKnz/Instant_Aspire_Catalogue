@@ -1,6 +1,4 @@
 @page "/favorites"
-@using Microsoft.AspNetCore.Authorization
-@attribute [Authorize(Roles = RoleNames.ReaderOrAdmin)]
 @implements IDisposable
 @using Aspire.WebApp.Services
 @inject GameStateService GameState

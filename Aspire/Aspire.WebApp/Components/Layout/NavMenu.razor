@@ -43,7 +43,7 @@
             <IconSearch CssClass="icon icon-primary" />
         </button>
 
-        <div class="user-menu" @onmouseleave="CloseUserMenu">
+        <div class="user-menu">
             <button class="user-button" type="button" aria-label="Compte" @onclick="ToggleUserMenu">
                 <IconUser CssClass="icon icon-primary" />
             </button>
@@ -105,8 +105,6 @@
     }
 
     private void ToggleUserMenu() => showUserMenu = !showUserMenu;
-
-    private void CloseUserMenu() => showUserMenu = false;
 
     private void HandleAuthenticationStateChanged(Task<AuthenticationState> task) =>
         _ = InvokeAsync(async () =>

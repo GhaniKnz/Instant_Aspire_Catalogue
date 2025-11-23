@@ -5,9 +5,7 @@ using System.Security.Claims;
 using System.Text.Json;
 using Microsoft.AspNetCore.Authentication;
 
-/// <summary>
-/// Normalizes Keycloak role claims so that authorization attributes can rely on "role".
-/// </summary>
+// on nettoie les claims keycloak pour avoir des roles "role" tout simples
 public sealed class ClaimsTransformer : IClaimsTransformation
 {
     public Task<ClaimsPrincipal> TransformAsync(ClaimsPrincipal principal)
@@ -46,8 +44,7 @@ public sealed class ClaimsTransformer : IClaimsTransformation
 
     private static void EnsureUserRole(ClaimsIdentity identity)
     {
-        // Si l'utilisateur est authentifié mais n'a aucun rôle explicite, on lui donne le rôle "user"
-        // pour permettre la navigation/lecture par défaut.
+        // si le gars est co mais sans role, on lui colle "user" pour lire tranquille
         var hasRole = identity.Claims.Any(c => c.Type == ClaimTypes.Role || c.Type == "role");
         if (!hasRole)
         {

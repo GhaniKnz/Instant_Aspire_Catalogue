@@ -1,7 +1,5 @@
 @page "/games/{Id:int}"
-@using Microsoft.AspNetCore.Authorization
 @using System.ComponentModel.DataAnnotations
-@attribute [Authorize(Roles = RoleNames.ReaderOrAdmin)]
 @implements IDisposable
 @using Aspire.WebApp.Services
 @inject IGameClient GameClient

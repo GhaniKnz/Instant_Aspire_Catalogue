@@ -9,197 +9,197 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Aspire.WebApp
 build_property.RootNamespace = Aspire.WebApp
-build_property.ProjectDir = C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP_Aspire\Aspire\Aspire.WebApp\
+build_property.ProjectDir = C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP\TP_Aspire\TP_Aspire\aspire\Aspire.WebApp\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP_Aspire\Aspire\Aspire.WebApp
+build_property.MSBuildProjectDirectory = C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\Dotnet\TP\TP_Aspire\TP_Aspire\aspire\Aspire.WebApp
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/AddTodoItem.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/AddTodoItem.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBZGRUb2RvSXRlbS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/App.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/App.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Dashboard/AssociationCard.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Dashboard/AssociationCard.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xEYXNoYm9hcmRcQXNzb2NpYXRpb25DYXJkLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Hero/Banner.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Hero/Banner.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xIZXJvXEJhbm5lci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/BaseIcon.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/BaseIcon.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xCYXNlSWNvbi5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconCatalogue.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconCatalogue.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uQ2F0YWxvZ3VlLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconDashboard.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconDashboard.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uRGFzaGJvYXJkLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconFavorites.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconFavorites.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uRmF2b3JpdGVzLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconFps.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconFps.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uRnBzLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconMultiplayer.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconMultiplayer.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uTXVsdGlwbGF5ZXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconNintendo.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconNintendo.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uTmludGVuZG8ucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconPc.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconPc.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uUGMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconPlaystation.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconPlaystation.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uUGxheXN0YXRpb24ucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconRpg.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconRpg.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uUnBnLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconSearch.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconSearch.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uU2VhcmNoLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconStrategy.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconStrategy.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uU3RyYXRlZ3kucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconTrending.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconTrending.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uVHJlbmRpbmcucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconUpcoming.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconUpcoming.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uVXBjb21pbmcucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconUser.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconUser.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uVXNlci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Icons/IconXbox.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Icons/IconXbox.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJY29uc1xJY29uWGJveC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/InteractiveGlobe.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/InteractiveGlobe.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJbnRlcmFjdGl2ZUdsb2JlLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Counter.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Counter.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Database.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Database.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xEYXRhYmFzZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Error.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Todos.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Todos.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb2Rvcy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Weather.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Weather.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXZWF0aGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Profile/UserBadges.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Profile/UserBadges.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQcm9maWxlXFVzZXJCYWRnZXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/RedirectToLogin.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/RedirectToLogin.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSZWRpcmVjdFRvTG9naW4ucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Routes.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Routes.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Shared/StarfieldBackground.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Shared/StarfieldBackground.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTaGFyZWRcU3RhcmZpZWxkQmFja2dyb3VuZC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/_Imports.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Dashboard/GlobeAssociations.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Dashboard/GlobeAssociations.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xEYXNoYm9hcmRcR2xvYmVBc3NvY2lhdGlvbnMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-irfhsqzy6d
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Games/GameCard.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Games/GameCard.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xHYW1lc1xHYW1lQ2FyZC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-7ufbf4ooym
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Games/GameForm.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Games/GameForm.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xHYW1lc1xHYW1lRm9ybS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-f3ug034652
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/InstantPlanet3D.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/InstantPlanet3D.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xJbnN0YW50UGxhbmV0M0QucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-7mmcdrfvh2
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Layout/LogInOrOut.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Layout/LogInOrOut.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTG9nSW5Pck91dC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-ms02a1f8ou
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Layout/MainLayout.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-u1gloocs6d
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Layout/NavMenu.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-qag23zwmib
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/AccessDenied.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/AccessDenied.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBY2Nlc3NEZW5pZWQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-ql9sloini6
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Admin/GamesAdmin.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Admin/GamesAdmin.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZG1pblxHYW1lc0FkbWluLnJhem9y
 build_metadata.AdditionalFiles.CssScope = b-lgfdawkzot
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Favorites.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Favorites.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGYXZvcml0ZXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-z4bdchueyo
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/GamesCatalog.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/GamesCatalog.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xHYW1lc0NhdGFsb2cucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-vckl4p85f4
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Games/GameDetails.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Games/GameDetails.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xHYW1lc1xHYW1lRGV0YWlscy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-3u2nrmokm1
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Home.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
 build_metadata.AdditionalFiles.CssScope = b-qtp6479rqz
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Profile.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Profile.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9maWxlLnJhem9y
 build_metadata.AdditionalFiles.CssScope = b-gi9xqkfzwm
 
-[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP_Aspire/Aspire/Aspire.WebApp/Components/Pages/Upcoming.razor]
+[C:/Users/abdelghani.kenouz/Desktop/Master__Cybersec/Dotnet/TP/TP_Aspire/TP_Aspire/aspire/Aspire.WebApp/Components/Pages/Upcoming.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVcGNvbWluZy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-cg6f9saq4f

@@ -2006,11 +2006,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
+      "projectUniqueName": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
       "projectName": "Aspire.ServiceDefaults",
-      "projectPath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
+      "projectPath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\Aspire.ServiceDefaults.csproj",
       "packagesPath": "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\obj\\",
+      "outputPath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\Aspire\\Aspire.ServiceDefaults\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

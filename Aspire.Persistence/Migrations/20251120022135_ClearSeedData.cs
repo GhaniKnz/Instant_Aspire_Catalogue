@@ -16,7 +16,7 @@ namespace Aspire.Persistence.Migrations
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            // No-op: seed removal cannot be reverted.
+            // rien à faire ici, on ne remet pas les seeds
         }
     }
 }

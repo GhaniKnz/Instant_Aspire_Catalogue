@@ -20,9 +20,12 @@ else
 }
 var keycloak = builder
     .AddKeycloak("keycloak", 8090)
-    .WithDataVolume()
-    .WithLifetime(ContainerLifetime.Persistent)
     .WithRealmImport("./Realms")
+    // on force l'import pour garder les mdp de demo au chaud
+    .WithEnvironment("KC_IMPORT_STRATEGY", "OVERWRITE_EXISTING")
+    // admin de secours pour reset les comptes si besoin
+    .WithEnvironment("KEYCLOAK_ADMIN", "admin")
+    .WithEnvironment("KEYCLOAK_ADMIN_PASSWORD", "admin")
     .WithBindMount(keycloakThemePath, "/opt/keycloak/themes/instant-aspire");
 
 var apiService = builder

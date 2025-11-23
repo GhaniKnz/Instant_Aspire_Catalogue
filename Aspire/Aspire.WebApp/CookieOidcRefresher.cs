@@ -15,8 +15,7 @@ internal sealed class CookieOidcRefresher(IOptionsMonitor<OpenIdConnectOptions> 
 {
     private readonly OpenIdConnectProtocolValidator oidcTokenValidator = new()
     {
-        // We no longer have the original nonce cookie which is deleted at the end of the authorization code flow having served its purpose.
-        // Even if we had the nonce, it's likely expired. It's not intended for refresh requests. Otherwise, we'd use oidcOptions.ProtocolValidator.
+        // pas de nonce quand on refresh, on fait simple
         RequireNonce = false,
     };
 

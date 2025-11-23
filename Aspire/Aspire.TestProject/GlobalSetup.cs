@@ -1,7 +1,4 @@
-﻿// Here you could define global logic that would affect all tests
-
-// You can use attributes at the assembly level to apply to all tests in the assembly
-
+﻿// ici c'est la config globale des tests, rien de fou
 using Aspire.Hosting;
 
 [assembly: Retry(3)]
@@ -17,7 +14,7 @@ public class GlobalSetup
     [Before(TestSession)]
     public static async Task SetUp()
     {
-        // Arrange
+        // setup du host avant les tests
         var appHost = await DistributedApplicationTestingBuilder.CreateAsync<Projects.Aspire_AppHost>();
         appHost.Services.ConfigureHttpClientDefaults(clientBuilder =>
         {

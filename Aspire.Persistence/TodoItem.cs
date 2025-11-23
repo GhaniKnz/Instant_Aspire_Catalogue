@@ -1,8 +1,6 @@
 namespace Aspire.Persistence;
 
-/// <summary>
-/// Represents a todo item stored in SQL Server.
-/// </summary>
+// todo basique en base, rien de fou
 public class TodoItem
 {
     public int Id { get; set; }

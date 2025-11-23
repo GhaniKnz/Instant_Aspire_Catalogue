@@ -17,17 +17,17 @@ using System.Reflection;
     ".5.0\\tools\\ext\\"))]
 [assembly: System.Reflection.AssemblyMetadata("dcpbinpath", ("C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\9" +
     ".5.0\\tools\\ext\\bin\\"))]
-[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", ("C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspir" +
-    "e.AppHost"))]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", ("C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire" +
+    "\\aspire\\Aspire.AppHost"))]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Aspire.AppHost.csproj")]
 [assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", ("C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\9.5.0\\too" +
     "ls\\Aspire.Dashboard.exe"))]
-[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", ("C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire\\Aspir" +
-    "e.AppHost\\obj\\"))]
+[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", ("C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire" +
+    "\\aspire\\Aspire.AppHost\\obj\\"))]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aspire.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d78c802f06830771a16dcdac582685dc7f2116a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aspire.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aspire.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

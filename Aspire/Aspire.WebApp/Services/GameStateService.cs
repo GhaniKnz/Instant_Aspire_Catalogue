@@ -3,9 +3,7 @@ namespace Aspire.WebApp.Services;
 using System.Collections.Generic;
 using Aspire.WebApp.Clients;
 
-/// <summary>
-/// Simple scoped service to persist filters, cache and favorite state while navigating.
-/// </summary>
+// petit service scoped pour garder filtres/cache/favs entre les pages
 public sealed class GameStateService
 {
     private readonly List<GameSummary> cache = [];

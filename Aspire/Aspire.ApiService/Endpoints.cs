@@ -42,7 +42,7 @@ public static class Endpoints
 
         games.MapGet(
                 "/",
-                [Authorize(Roles = ReaderRoles)]
+                [AllowAnonymous]
                 async (
                     [AsParameters] GameQueryParameters parameters,
                     [FromServices] MyAppContext db,
@@ -64,7 +64,7 @@ public static class Endpoints
 
         games.MapGet(
                 "/{id:int}",
-                [Authorize(Roles = ReaderRoles)]
+                [AllowAnonymous]
                 async (int id, [FromServices] MyAppContext db, CancellationToken cancellationToken) =>
                 {
                     var game = await db.Games

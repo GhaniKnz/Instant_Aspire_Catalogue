@@ -16,13 +16,12 @@ using Microsoft.AspNetCore.Components.Server;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add service defaults & Aspire client integrations.
+// on branche aspire + discovery + cache redis
 builder.AddServiceDefaults();
 builder.AddRedisOutputCache("cache");
 
-// Add services to the container.
 builder.Services.AddRazorComponents().AddInteractiveServerComponents();
-// Enable detailed Blazor circuit errors in Development to help diagnose server exceptions
+// en dev je laisse les erreurs blazor bien verbeuses
 builder.Services.Configure<CircuitOptions>(options => options.DetailedErrors = true);
 builder.Services.AddAntiforgery();
 builder.Services.AddAuthorization();
@@ -43,12 +42,11 @@ builder
 builder
     .Services.AddHttpClient<ITodoClient, TodoClient>(client =>
     {
-        // This URL uses "https+http://" to indicate HTTPS is preferred over HTTP.
         client.BaseAddress = new("https+http://apiservice");
     })
     .AddHttpMessageHandler<TokenHandler>();
 
-// Ajout de l'authentification OIDC
+// auth oidc maison
 builder
     .Services.AddAuthentication(options =>
     {
@@ -93,7 +91,6 @@ var app = builder.Build();
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error", createScopeForErrors: true);
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
 

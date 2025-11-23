@@ -1,8 +1,6 @@
 namespace Aspire.WebApp.Security;
 
-/// <summary>
-/// Centralized role constants shared across the UI.
-/// </summary>
+// constantes des roles qu'on check un peu partout
 public static class RoleNames
 {
     public const string Reader = "reader";

@@ -2,9 +2,7 @@ namespace Aspire.WebApp.Clients;
 
 using System.ComponentModel.DataAnnotations;
 
-/// <summary>
-/// Read model used by the UI game catalog.
-/// </summary>
+// dto light pour afficher le cata
 public sealed record GameSummary(
     int Id,
     string Title,
@@ -23,9 +21,7 @@ public sealed record GameSummary(
     string? FeatureList
 );
 
-/// <summary>
-/// Detailed model for the game page.
-/// </summary>
+// dto detail pour la page jeu
 public sealed record GameDetail(
     int Id,
     string Title,
@@ -45,9 +41,7 @@ public sealed record GameDetail(
     string? FeatureList
 );
 
-/// <summary>
-/// Shared model for create and edit operations.
-/// </summary>
+// payload pour add/edit un jeu
 public sealed class SaveGameRequest
 {
     [Required]
@@ -105,9 +99,7 @@ public sealed class SaveGameRequest
     public string? FeatureList { get; set; }
 }
 
-/// <summary>
-/// Filter configuration for catalog queries.
-/// </summary>
+// filtres du cata quand on call l'api
 public sealed class GameFilter
 {
     public string? Search { get; set; }

@@ -13,9 +13,7 @@ internal static class LoginLogoutEndpointRouteBuilderExtensions
         group.MapGet("/login", (string? returnUrl) => TypedResults.Challenge(GetAuthProperties(returnUrl)))
             .AllowAnonymous();
 
-        // Sign out of the Cookie and OIDC handlers. If you do not sign out with the OIDC handler,
-        // the user will automatically be signed back in the next time they visit a page that requires authentication
-        // without being able to choose another account.
+        // logout global (cookie + oidc) sinon ca recolle direct
         group.MapPost("/logout", ([FromForm] string? returnUrl) => TypedResults.SignOut(GetAuthProperties(returnUrl),
             [CookieAuthenticationDefaults.AuthenticationScheme, "oidc"]));
 
@@ -24,10 +22,9 @@ internal static class LoginLogoutEndpointRouteBuilderExtensions
 
     private static AuthenticationProperties GetAuthProperties(string? returnUrl)
     {
-        // TODO: Use HttpContext.Request.PathBase instead.
         const string pathBase = "/";
 
-        // Prevent open redirects.
+        // on evite les redir chelou
         if (string.IsNullOrEmpty(returnUrl))
         {
             returnUrl = pathBase;

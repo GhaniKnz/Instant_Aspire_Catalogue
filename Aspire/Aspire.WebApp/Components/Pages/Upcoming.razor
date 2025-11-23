@@ -1,8 +1,6 @@
 @page "/upcoming"
-@using Microsoft.AspNetCore.Authorization
 @using System.Globalization
 @using System.Linq
-@attribute [Authorize(Roles = RoleNames.ReaderOrAdmin)]
 @using Aspire.WebApp.Services
 @inject IGameClient GameClient
 @inject GameStateService GameState

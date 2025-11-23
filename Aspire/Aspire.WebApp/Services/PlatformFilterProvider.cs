@@ -2,9 +2,7 @@ namespace Aspire.WebApp.Services;
 
 using System.Collections.Generic;
 
-/// <summary>
-/// Provides a consistent list of platform filters shared across the catalogue and upcoming views.
-/// </summary>
+// liste des plateformes qu'on reuse partout
 public static class PlatformFilterProvider
 {
     public static IReadOnlyList<PlatformFilterOption> Default { get; } =

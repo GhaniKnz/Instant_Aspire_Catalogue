@@ -9,12 +9,12 @@ using Microsoft.IdentityModel.Tokens;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add service defaults & Aspire client integrations.
+// ici on branche les defaults aspire + disco
 builder.AddServiceDefaults();
 
 builder.AddSqlServerDbContext<MyAppContext>("MyAppDb");
 
-// Add services to the container.
+// ici on cable les middlewares api
 builder.Services.AddProblemDetails();
 builder
     .Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
@@ -24,24 +24,24 @@ builder
         {
             options.Authority = builder.Configuration["Authentication:OIDC:Authority"];
             options.Audience = builder.Configuration["Authentication:OIDC:Audience"];
-            options.RequireHttpsMetadata = false; // in local, we work in http
+            options.RequireHttpsMetadata = false; // on reste en http en dev
             options.TokenValidationParameters = new TokenValidationParameters
             {
                 ValidateAudience = true,
                 ValidateIssuer = true,
                 ValidateLifetime = true,
                 ValidateIssuerSigningKey = true,
-                NameClaimType = "name", // map "name" claim to ClaimsPrincipal.Name
-                RoleClaimType = "role", // map "role" claim to ClaimsPrincipal.Role
+                NameClaimType = "name", // on map le nom tout simple
+                RoleClaimType = "role", // idem pour les roles
             };
-            options.MapInboundClaims = false; // to keep original claim types
+            options.MapInboundClaims = false; // on garde les claims brutes
         }
     );
 builder.Services.AddAuthorization();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
+// pipeline basique api
 app.UseExceptionHandler();
 app.UseAuthentication();
 app.UseAuthorization();
@@ -52,7 +52,6 @@ app.MapEndpoints();
 
 if (app.Environment.IsDevelopment())
 {
-    // Ensure database is created/migrated and seeded using the configured execution strategy (retries, resiliency, etc.)
     using var scope = app.Services.CreateScope();
     var context = scope.ServiceProvider.GetRequiredService<MyAppContext>();
     var executionStrategy = context.Database.CreateExecutionStrategy();
@@ -62,7 +61,7 @@ if (app.Environment.IsDevelopment())
         var appliedMigrations = await context.Database.GetAppliedMigrationsAsync();
         if (!appliedMigrations.Any())
         {
-            // Database was created previously without migrations (EnsureCreated). Drop it to let migrations take over.
+            // si base bricolée sans migr, on reset et on relance propre
             await context.Database.EnsureDeletedAsync();
         }
 

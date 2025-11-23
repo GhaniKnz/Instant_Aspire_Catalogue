@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KqmXo4qaSGQ=",
+  "dgSpecHash": "jdjr/Bto1aw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP_Aspire\\Aspire.Persistence\\Aspire.Persistence.csproj",
+  "projectFilePath": "C:\\Users\\abdelghani.kenouz\\Desktop\\Master__Cybersec\\Dotnet\\TP\\TP_Aspire\\TP_Aspire\\Aspire.Persistence\\Aspire.Persistence.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\abdelghani.kenouz\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
